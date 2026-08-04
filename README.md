@@ -1,4 +1,4 @@
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Rabin Gharti Magar
 
 ## About Me
 
@@ -33,7 +33,7 @@ I believe in learning by building projects, solving problems, and improving cons
 
 ## Connect With Me
 
-- LinkedIn: [Your LinkedIn Link]
+- LinkedIn: www.linkedin.com/in/rabin-gharti-magar-155794427
 
 ---
 
