@@ -1,44 +1,61 @@
-# Hi, I'm Rabin Gharti Magar
+# Hi, I'm Rabin Gharti Magar 👋
 
-## About Me
+### Aspiring MERN Stack Developer | Software Engineering Student
 
-I am a Software Engineering student starting my journey in technology, with a strong interest in Artificial Intelligence and building useful software solutions.
+I'm passionate about software development and building practical web applications. I enjoy learning new technologies, solving problems, and turning ideas into functional applications.
 
-Currently, I am learning programming, web development, software engineering fundamentals, and exploring AI technologies.
+## 🚀 About Me
 
-I believe in learning by building projects, solving problems, and improving consistently.
+- 🎓 Software Engineering student
+- 💻 Full MERN Stack Development course graduate
+- 🌱 Continuously improving my JavaScript and React skills
+- 🛠️ Interested in full-stack web development
+- 🎯 Looking for opportunities to gain practical industry experience and grow as a developer
 
-## Currently Learning
+## 💻 Tech Stack
 
-- HTML & CSS
+**Frontend**
+- HTML5
+- CSS3
 - JavaScript
-- Git & GitHub
-- Software Development Fundamentals
-- Artificial Intelligence concepts
+- React.js
 
-## Goals
+**Backend**
+- Node.js
+- Express.js
 
-- Build real-world software projects
-- Improve my programming and problem-solving skills
-- Learn how AI can be used to create useful solutions
-- Grow into a skilled software engineer
+**Database**
+- MongoDB
 
-## Technologies I'm Exploring
-
-- HTML
-- CSS
-- JavaScript
+**Tools**
 - Git
 - GitHub
+- VS Code
 
-## Connect With Me
+## 📂 Featured Projects
 
-### 🤝 Connect With Me
+🚧 Currently building projects to demonstrate my MERN Stack development skills.
 
-- 💻 GitHub: [zpytpuaz-ai](https://github.com/zpytpuaz-ai)
-- 📧 Email: zpytpuaz@gmail.com
-- 💼LinkedIn: www.linkedin.com/in/rabin-gharti-magar-155794427
+Stay tuned for upcoming projects!
+
+## 📈 Current Goals
+
+- Build real-world full-stack applications.
+- Improve problem-solving and programming skills.
+- Develop clean, maintainable and efficient code.
+- Gain professional experience through internships.
+- Contribute to collaborative development projects.
+
+## 🏆 Education & Learning
+
+- Full MERN Stack Development — Skill Shikshya
+- Software Engineering — Currently Studying
+
+## 🤝 Let's Connect
+
+- 📧 Email: [zpytpuaz@gmail.com](mailto:zpytpuaz@gmail.com)
+- 💼 LinkedIn: [Rabin Gharti Magar](https://www.linkedin.com/in/rabin-gharti-magar-155794427/)
 
 ---
 
-⭐ Always learning. Always building.
+⭐ Always learning. Always building. Always improving.
