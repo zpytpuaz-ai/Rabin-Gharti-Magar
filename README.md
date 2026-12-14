@@ -33,7 +33,11 @@ I believe in learning by building projects, solving problems, and improving cons
 
 ## Connect With Me
 
-- LinkedIn: www.linkedin.com/in/rabin-gharti-magar-155794427
+### 🤝 Connect With Me
+
+- 💻 GitHub: [zpytpuaz-ai](https://github.com/zpytpuaz-ai)
+- 📧 Email: zpytpuaz@gmail.com
+- 💼LinkedIn: www.linkedin.com/in/rabin-gharti-magar-155794427
 
 ---
 
